@@ -136,7 +136,6 @@ The `example-app/` folder contains a small Vite demo for checking status, enabli
 This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
 
 - [`@capgo/capacitor-device-info`](https://github.com/Cap-go/capacitor-device-info) ([docs](https://capgo.app/docs/plugins/device-info/)) — Need more than Reading device proximity sensor status? `@capgo/capacitor-device-info` includes this plus Full hardware telemetry (CPU, memory, GPU, storage, thermal, barometer, light, humidity).
-
 <!-- capgo-related-plugins:end -->
 
 ## API
